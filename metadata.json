@@ -1,0 +1,6 @@
+{
+  "name": "VigilOps Command Portal",
+  "description": "Enterprise Admin and Agent operations console featuring IP address login security, email and mobile cross-check recovery, work lifecycle management, AI verification tools, PIN code finder, and real-time voice/video calling.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
